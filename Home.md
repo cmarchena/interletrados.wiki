@@ -1,0 +1,9 @@
+# Misión, visión, valores
+## Visión
+Interletrados promueve y ejerce una nueva forma de abogacía, a través de la figura del “lean lawyering”: una asesoría jurídica enfocada en las necesidades de sus clientes, aliada y conocedora del negocio, que busca establecer una relación de largo plazo basada en la confianza y la transparencia. Una abogacía promotora de la prevención de riesgos legales y la mediación, un gremio interconectado y con conciencia social, a través de la colaboración y el trabajo probono. 
+La **promoción** la realizamos a través de una comunidad digital, punto de encuentro de abogados que aspiran a promover este cambio, donde se reciben formación en herramientas que les permitan entender mejor las necesidades de sus clientes (marketing, gestión de proyectos, productividad). La ciudadanía en general se beneficia del intercambio y creación de estos abogados ya que esta información que da respuesta a su duda legal es de libre acceso (sin coste) y el ciudadano tiene la posibilidad de contactar al abogado para una asesoría en mayor profundidad. 
+A su vez el **ejercicio** de esta abogacía lo realizamos brindando a nuestros clientes una asesoría jurídica basada en la gestión de riesgos legales, proponiendo las acciones de mitigación de riesgos más adecuadas a las necesidades del cliente, las cuales son realizadas por un equipo de profesionales del Derecho, expertos en sus respectivas áreas de práctica, seleccionado y coordinado por Interletrados. 
+## Visión
+Nuestra visión es ser la empresa referente en España tanto en promoción como en ejercicio de esta nueva abogacía (lean lawyering).
+## Valores
+Nuestros valores son la centralización en el cliente, integridad, transparencia, visión de largo plazo.
